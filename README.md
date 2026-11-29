@@ -36,7 +36,7 @@ pytest --cov=src
 - `tests/`: pruebas unitarias con pytest
 - `.github/workflows/ci.yml`: pipeline de GitHub Actions
 
-  Laboratorio 2: MLP con Bank Marketing (UCI)
+#Laboratorio 2: MLP con Bank Marketing (UCI)
 
 Notebook: Laboratorio_UCV_MLP_Bank_Marketing_UCI.ipynb (ejecutado en Google Colab).
 
